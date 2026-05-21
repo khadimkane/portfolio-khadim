@@ -6,19 +6,19 @@ html {
 
 /* MODE CLAIR (par défaut) */
 body {
-  background: rgba(30, 30, 204, 0.021);
-  color: rgba(0, 0, 0, 0.562);
+  background: #210963;
+  color: #0f172a;
 }
 
 /* MODE SOMBRE */
 html.dark body {
-  background: #001c9b98;
-  color: white;
+  background: #020617;
+  color: #f8fafc;
 }
 
 /* Texte dégradé */
 .gradient-text {
-  background: linear-gradient(to right, #515e64, #8b5cf6);
+  background: linear-gradient(to right, #c6c6d1, #8b5cf6);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }

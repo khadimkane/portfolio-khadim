@@ -20,7 +20,7 @@ export default function Contact() {
                 </div>
 
                 <div className="grid lg:grid-cols-2 gap-16 items-start">
-                    
+
                     {/* Left Column - Contact Info */}
                     <motion.div
                         initial={{ opacity: 0, x: -50 }}
@@ -37,7 +37,7 @@ export default function Contact() {
                                 </div>
                                 <div>
                                     <p className="text-sm text-gray-400 mb-1">{t.contact.emailLabel}</p>
-                                    <p className="text-white font-medium">keitamamadoulahi@gmail.com</p>
+                                    <p className="text-white font-medium">khadimkane0699@gmail.com</p>
                                 </div>
                             </div>
 
@@ -48,7 +48,7 @@ export default function Contact() {
                                 </div>
                                 <div>
                                     <p className="text-sm text-gray-400 mb-1">{t.contact.phoneLabel}</p>
-                                    <p className="text-white font-medium">+221 78 367 21 62</p>
+                                    <p className="text-white font-medium">+221 77 699 13 16</p>
                                 </div>
                             </div>
 
@@ -59,7 +59,7 @@ export default function Contact() {
                                 </div>
                                 <div>
                                     <p className="text-sm text-gray-400 mb-1">{t.contact.locationLabel}</p>
-                                    <p className="text-white font-medium">{t.contact.locationValue}</p>
+                                    <p className="text-white font-medium">Dakar, Yeumbeul Sud</p>
                                 </div>
                             </div>
                         </div>

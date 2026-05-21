@@ -108,6 +108,11 @@ export const en = {
       }
     ]
   },
+  gallery: {
+    title: "My Gallery",
+    navTitle: "Gallery",
+    subtitle: "A collection of my photographs, designs, and visual moments."
+  },
   contact: {
     title: "Let's Work Together",
     subtitle: "Available for collaboration opportunities or freelance projects. Send me a message and let's discuss your project.",

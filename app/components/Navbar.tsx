@@ -38,6 +38,11 @@ export default function Navbar() {
                             {t.nav.projects}
                         </a>
                     </li>
+                    <li>
+                        <a href="#gallery" className="text-sm font-medium text-gray-300 hover:text-white transition-colors">
+                            {t.gallery?.navTitle || "Gallery"}
+                        </a>
+                    </li>
                 </ul>
 
                 {/* Right Side: Socials, Lang, Theme & CTA */}

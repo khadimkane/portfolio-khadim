@@ -108,6 +108,11 @@ export const fr = {
       }
     ]
   },
+  gallery: {
+    title: "Ma Galerie",
+    navTitle: "Galerie",
+    subtitle: "Une collection de mes photographies, designs et moments visuels."
+  },
   contact: {
     title: "Travaillons ensemble",
     subtitle: "Disponible pour des opportunités de collaboration ou des projets freelance. Envoyez-moi un message et discutons de votre projet.",

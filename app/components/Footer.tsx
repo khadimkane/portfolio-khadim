@@ -15,10 +15,10 @@ export default function Footer() {
         <footer className="relative pt-24 pb-12 px-6 overflow-hidden bg-[#0A0A0B] border-t border-white/[0.05]">
             {/* Ambient Background Line */}
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-5xl h-[1px] bg-gradient-to-r from-transparent via-white/20 to-transparent" />
-            
+
             <div className="max-w-7xl mx-auto">
                 <div className="grid lg:grid-cols-12 gap-12 lg:gap-8 mb-20">
-                    
+
                     {/* Brand & Bio */}
                     <div className="lg:col-span-5 space-y-8">
                         <h2 className="text-4xl font-serif font-bold text-white tracking-wide">
@@ -62,15 +62,15 @@ export default function Footer() {
                         <ul className="space-y-6">
                             <li className="flex items-start gap-4 text-gray-400">
                                 <MapPin size={22} className="shrink-0 text-white/40" />
-                                <span className="leading-tight mt-0.5">{t.contact.locationValue}</span>
+                                <span className="leading-tight mt-0.5">Dakar, Yeumbeul Sud</span>
                             </li>
                             <li className="flex items-center gap-4 text-gray-400">
                                 <Phone size={22} className="text-white/40" />
-                                <span>+221 78 367 21 62</span>
+                                <span>+221 77 699 13 16</span>
                             </li>
                             <li className="flex items-center gap-4 text-gray-400">
                                 <Mail size={22} className="text-white/40" />
-                                <span>keitamamadoulahi@gmail.com</span>
+                                <span>khadimkane0699@gmail.com</span>
                             </li>
                         </ul>
                     </div>
@@ -82,7 +82,7 @@ export default function Footer() {
                     <p className="text-gray-500 text-sm">
                         © {new Date().getFullYear()} {t.footer.copyright}
                     </p>
-                    
+
                     <a
                         href="#"
                         className="w-12 h-12 rounded-full bg-white/[0.03] border border-white/[0.08] flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/10 hover:-translate-y-2 transition-all shadow-lg"
