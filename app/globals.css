@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* MODE CLAIR (par défaut) */
+body {
+  background: rgba(30, 30, 204, 0.021);
+  color: rgba(0, 0, 0, 0.562);
+}
+
+/* MODE SOMBRE */
+html.dark body {
+  background: #001c9b98;
+  color: white;
+}
+
+/* Texte dégradé */
+.gradient-text {
+  background: linear-gradient(to right, #515e64, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Glass effect */
+.glass {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Titre section */
+.section-title {
+  font-size: 3rem;
+  font-weight: bold;
+}
