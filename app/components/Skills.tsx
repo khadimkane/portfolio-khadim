@@ -2,68 +2,71 @@
 
 import { motion } from "framer-motion";
 import { Code, Server, Palette, Users } from "lucide-react";
-
-const skillCategories = [
-    {
-        title: "Frontend & Mobile",
-        icon: <Code className="text-white" size={24} />,
-        iconBg: "bg-sky-500",
-        skills: [
-            "Angular",
-            "React",
-            "Flutter",
-            "HTML/CSS",
-            "TailwindCSS",
-            "JavaScript/TypeScript"
-        ]
-    },
-    {
-        title: "Backend & Data",
-        icon: <Server className="text-white" size={24} />,
-        iconBg: "bg-emerald-500",
-        skills: [
-            "Node.js",
-            "NestJS",
-            "Spring Boot",
-            "Python",
-            "Big Data",
-            "Deep Learning"
-        ]
-    },
-    {
-        title: "Design UX/UI",
-        icon: <Palette className="text-white" size={24} />,
-        iconBg: "bg-rose-500",
-        skills: [
-            "Figma",
-            "Prototypage",
-            "Wireframing",
-            "Design System"
-        ]
-    },
-    {
-        title: "Soft Skills",
-        icon: <Users className="text-white" size={24} />,
-        iconBg: "bg-purple-500",
-        skills: [
-            "Travail d'équipe",
-            "Leadership",
-            "Communication",
-            "Pensée critique"
-        ]
-    }
-];
+import { useLanguage } from "../context/LanguageContext";
 
 export default function Skills() {
+    const { t } = useLanguage();
+
+    const skillCategories = [
+        {
+            title: t.skills.frontend,
+            icon: <Code className="text-white" size={24} />,
+            iconBg: "bg-sky-500",
+            skills: [
+                "Angular",
+                "React",
+                "Flutter",
+                "HTML/CSS",
+                "TailwindCSS",
+                "JavaScript/TypeScript"
+            ]
+        },
+        {
+            title: t.skills.backend,
+            icon: <Server className="text-white" size={24} />,
+            iconBg: "bg-emerald-500",
+            skills: [
+                "Node.js",
+                "NestJS",
+                "Spring Boot",
+                "Python",
+                "Big Data",
+                "Deep Learning"
+            ]
+        },
+        {
+            title: t.skills.design,
+            icon: <Palette className="text-white" size={24} />,
+            iconBg: "bg-rose-500",
+            skills: [
+                "Figma",
+                "Prototypage",
+                "Wireframing",
+                "Design System"
+            ]
+        },
+        {
+            title: t.skills.soft,
+            icon: <Users className="text-white" size={24} />,
+            iconBg: "bg-purple-500",
+            skills: [
+                t.skills.items.soft1,
+                t.skills.items.soft2,
+                t.skills.items.soft3,
+                t.skills.items.soft4
+            ]
+        }
+    ];
+
     return (
         <section id="skills" className="py-32 px-6">
             <div className="max-w-7xl mx-auto">
                 <div className="text-center mb-16">
                     <h2 className="text-4xl md:text-5xl font-bold mb-4 font-serif text-white tracking-wide">
-                        Mes Compétences
+                        {t.skills.title}
                     </h2>
                     <p className="text-gray-400 max-w-2xl mx-auto text-lg">
-                        Un mélange équilibré de compétences techniques et de design pour créer des solutions complètes.
+                        {t.skills.subtitle}
                     </p>
                 </div>
 

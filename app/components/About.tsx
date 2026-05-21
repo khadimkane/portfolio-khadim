@@ -1,10 +1,15 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { useLanguage } from "../context/LanguageContext";
 
 export default function About() {
+    const { t } = useLanguage();
+
     return (
         <section id="about" className="py-32 px-6 relative">
+            <div className="absolute top-1/2 left-0 w-[500px] h-[500px] bg-sky-500/5 blur-[120px] rounded-full -translate-y-1/2 -z-10 pointer-events-none" />
+            
             <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
                 
                 {/* Left Side - Visual/Stats Placeholder */}
@@ -21,12 +26,12 @@ export default function About() {
                         
                         <div className="relative z-10 space-y-8">
                             <div className="bg-white/[0.03] border border-white/[0.08] p-6 rounded-2xl backdrop-blur-sm">
-                                <h4 className="text-4xl font-bold font-serif text-white mb-2">10+</h4>
-                                <p className="text-gray-400">Années d'expérience cumulées</p>
+                                <h4 className="text-4xl font-bold font-serif text-white mb-2">{t.about.stats.years}</h4>
+                                <p className="text-gray-400">{t.about.stats.yearsText}</p>
                             </div>
                             <div className="bg-white/[0.03] border border-white/[0.08] p-6 rounded-2xl backdrop-blur-sm ml-8">
-                                <h4 className="text-4xl font-bold font-serif text-white mb-2">50+</h4>
-                                <p className="text-gray-400">Projets web et design déployés</p>
+                                <h4 className="text-4xl font-bold font-serif text-white mb-2">{t.about.stats.projects}</h4>
+                                <p className="text-gray-400">{t.about.stats.projectsText}</p>
                             </div>
                         </div>
                     </div>
@@ -40,21 +45,24 @@ export default function About() {
                     viewport={{ once: true }}
                 >
                     <h2 className="text-4xl md:text-5xl font-bold mb-8 font-serif tracking-wide text-white">
-                        À propos de moi
+                        {t.about.title}
                     </h2>
 
                     <div className="space-y-6 text-lg text-gray-300 leading-relaxed font-light">
                         <p>
-                            Expert reconnu en <strong className="text-white font-medium">Développement Web</strong> et en <strong className="text-white font-medium">Design Graphique</strong>, je combine créativité visuelle et ingénierie logicielle pour concevoir des expériences digitales d'exception.
+                            {t.about.p1_1} 
+                            <strong className="text-white font-medium">{t.about.p1_2}</strong>
+                            {t.about.p1_3} 
+                            <strong className="text-white font-medium">{t.about.p1_4}</strong>
+                            {t.about.p1_5}
                         </p>
                         <p>
-                            Avec mon profil de créatif et développeur senior, j'apporte une vision globale sur chaque projet. Je maîtrise parfaitement les fondations technologiques modernes (React, Node.js, etc.) tout en appliquant les principes de design UX/UI les plus exigeants de l'industrie.
+                            {t.about.p2}
                         </p>
                         <p>
-                            Mon approche se distingue par l'excellence architecturale et la perfection du détail visuel. Chaque ligne de code et chaque pixel servent une expérience utilisateur optimale, conçue pour transformer l'interaction en émotion et marquer les esprits.
+                            {t.about.p3}
                         </p>
                     </div>
-
                 </motion.div>
 
             </div>

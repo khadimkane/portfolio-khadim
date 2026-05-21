@@ -6,10 +6,13 @@ import {
     MapPin,
     ArrowUp
 } from "lucide-react";
+import { useLanguage } from "../context/LanguageContext";
 
 export default function Footer() {
+    const { t } = useLanguage();
+
     return (
-        <footer className="relative pt-24 pb-12 px-6 overflow-hidden">
+        <footer className="relative pt-24 pb-12 px-6 overflow-hidden bg-[#0A0A0B] border-t border-white/[0.05]">
             {/* Ambient Background Line */}
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-5xl h-[1px] bg-gradient-to-r from-transparent via-white/20 to-transparent" />
             
@@ -22,7 +25,7 @@ export default function Footer() {
                             Khadim Kane.
                         </h2>
                         <p className="text-gray-400 text-lg leading-relaxed max-w-md font-light">
-                            Façonnant l'avenir du web, une ligne de code et un pixel à la fois. Expert en ingénierie front-end et en design d'interfaces haut de gamme.
+                            {t.footer.desc}
                         </p>
                         <div className="flex gap-4 pt-2">
                             <a href="#" className="w-12 h-12 rounded-xl bg-white/[0.03] border border-white/[0.08] flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/10 hover:border-white/20 transition-all shadow-lg">
@@ -40,26 +43,26 @@ export default function Footer() {
                     {/* Navigation Links */}
                     <div className="lg:col-span-3 lg:col-start-7">
                         <h3 className="text-white font-medium mb-8 uppercase tracking-wider text-sm opacity-60">
-                            Navigation Rapide
+                            {t.footer.navTitle}
                         </h3>
                         <ul className="space-y-4">
-                            <li><a href="#about" className="text-gray-400 hover:text-white transition-colors">À propos</a></li>
-                            <li><a href="#formation" className="text-gray-400 hover:text-white transition-colors">Parcours</a></li>
-                            <li><a href="#skills" className="text-gray-400 hover:text-white transition-colors">Expertises</a></li>
-                            <li><a href="#projects" className="text-gray-400 hover:text-white transition-colors">Réalisations</a></li>
-                            <li><a href="#contact" className="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                            <li><a href="#about" className="text-gray-400 hover:text-white transition-colors">{t.nav.about}</a></li>
+                            <li><a href="#formation" className="text-gray-400 hover:text-white transition-colors">{t.nav.formation}</a></li>
+                            <li><a href="#skills" className="text-gray-400 hover:text-white transition-colors">{t.nav.skills}</a></li>
+                            <li><a href="#projects" className="text-gray-400 hover:text-white transition-colors">{t.nav.projects}</a></li>
+                            <li><a href="#contact" className="text-gray-400 hover:text-white transition-colors">{t.nav.contact}</a></li>
                         </ul>
                     </div>
 
                     {/* Contact Info */}
                     <div className="lg:col-span-3">
                         <h3 className="text-white font-medium mb-8 uppercase tracking-wider text-sm opacity-60">
-                            Coordonnées
+                            {t.footer.contactTitle}
                         </h3>
                         <ul className="space-y-6">
                             <li className="flex items-start gap-4 text-gray-400">
                                 <MapPin size={22} className="shrink-0 text-white/40" />
-                                <span className="leading-tight mt-0.5">Dakar, Sénégal<br/>Asecna Gadaye</span>
+                                <span className="leading-tight mt-0.5">{t.contact.locationValue}</span>
                             </li>
                             <li className="flex items-center gap-4 text-gray-400">
                                 <Phone size={22} className="text-white/40" />
@@ -77,7 +80,7 @@ export default function Footer() {
                 {/* Bottom Bar */}
                 <div className="flex flex-col-reverse md:flex-row items-center justify-between gap-6 pt-8 border-t border-white/[0.05]">
                     <p className="text-gray-500 text-sm">
-                        © {new Date().getFullYear()} Khadim Kane. Conçu avec passion et précision.
+                        © {new Date().getFullYear()} {t.footer.copyright}
                     </p>
                     
                     <a
