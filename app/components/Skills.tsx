@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Code, Server, Palette, Users } from "lucide-react";
+import { Code, Database, Network, Users } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 
 export default function Skills() {
@@ -13,36 +13,35 @@ export default function Skills() {
             icon: <Code className="text-white" size={24} />,
             iconBg: "bg-sky-500",
             skills: [
-                "Angular",
-                "React",
-                "Flutter",
-                "HTML/CSS",
+                "HTML5 / CSS3",
+                "React.js",
+                "JavaScript / TypeScript",
                 "TailwindCSS",
-                "JavaScript/TypeScript"
+                "Laravel",
             ]
         },
         {
             title: t.skills.backend,
-            icon: <Server className="text-white" size={24} />,
+            icon: <Database className="text-white" size={24} />,
             iconBg: "bg-emerald-500",
             skills: [
-                "Node.js",
-                "NestJS",
-                "Spring Boot",
-                "Python",
-                "Big Data",
-                "Deep Learning"
+
+                "MySQL",
+                "PostgreSQL",
+                "Firebase",
+                "SQL Server"
             ]
         },
         {
             title: t.skills.design,
-            icon: <Palette className="text-white" size={24} />,
+            icon: <Network className="text-white" size={24} />,
             iconBg: "bg-rose-500",
             skills: [
-                "Figma",
-                "Prototypage",
-                "Wireframing",
-                "Design System"
+                "Windows Server & Linux",
+                "TCP/IP, DNS, DHCP",
+                "VLAN, VPN",
+                "Cisco IOS & GNS3",
+                "AWS, VMware, VirtualBox"
             ]
         },
         {

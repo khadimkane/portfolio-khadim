@@ -21,7 +21,15 @@ export default function Hero() {
                     </h1>
 
                     <p className="mt-6 text-gray-300 text-lg sm:text-xl font-light">
-                        {t.hero.role1} <br/> {t.hero.role2}
+                        {Object.keys(t.hero)
+                            .filter(key => key.startsWith('role'))
+                            .sort()
+                            .map((key, index) => (
+                                <span key={key}>
+                                    {index > 0 && <br />}
+                                    {t.hero[key as keyof typeof t.hero]}
+                                </span>
+                            ))}
                     </p>
 
                     <div className="mt-8 flex gap-4">

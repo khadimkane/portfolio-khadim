@@ -8,11 +8,21 @@ export default function Gallery() {
     const [selectedImage, setSelectedImage] = useState<string | null>(null);
     const [showAll, setShowAll] = useState(false);
 
-    // Images de remplacement. Mettez vos propres photos dans le dossier public et changez les chemins ici (ex: "/ma-photo1.jpg")
+    // Images de la galerie
     const photos = [
         "/WhatsApp Image 2026-05-21 at 15.10.26.jpeg",
-        "/WhatsApp Image 2026-05-21 at 15.10.28.jpeg",
         "/WhatsApp Image 2026-05-21 at 15.10.28 (1).jpeg",
+        "/1.jpeg",
+        "/WhatsApp Image 2024-07-25 at 16.43.27.jpeg",
+        "/WhatsApp Image 2024-07-26 at 01.27.24 (1).jpeg",
+        "/WhatsApp Image 2024-07-26 at 01.27.26.jpeg",
+        "/WhatsApp Image 2024-07-26 at 01.27.27.jpeg",
+        "/WhatsApp Image 2024-07-26 at 01.27.29.jpeg",
+        "/WhatsApp Image 2024-07-26 at 01.27.31.jpeg",
+        "/WhatsApp Image 2024-07-26 at 01.27.34.jpeg",
+        "/WhatsApp Image 2024-07-26 at 01.27.35.jpeg",
+        "/WhatsApp Image 2024-07-26 at 01.27.36.jpeg",
+        "/WhatsApp Image 2026-05-21 at 15.10.28 (10).jpeg",
         "/WhatsApp Image 2026-05-21 at 15.10.28 (2).jpeg",
         "/WhatsApp Image 2026-05-21 at 15.10.28 (3).jpeg",
         "/WhatsApp Image 2026-05-21 at 15.10.28 (4).jpeg",
@@ -21,7 +31,8 @@ export default function Gallery() {
         "/WhatsApp Image 2026-05-21 at 15.10.28 (7).jpeg",
         "/WhatsApp Image 2026-05-21 at 15.10.28 (8).jpeg",
         "/WhatsApp Image 2026-05-21 at 15.10.28 (9).jpeg",
-        "/WhatsApp Image 2026-05-21 at 15.10.28 (10).jpeg"
+        "/WhatsApp Image 2026-05-21 at 15.10.28.jpeg",
+        "/profile.jpg"
     ];
 
     return (
@@ -65,12 +76,12 @@ export default function Gallery() {
                             onClick={() => setShowAll(!showAll)}
                             className="px-8 py-3 rounded-full bg-sky-500 hover:bg-sky-600 text-white font-medium transition-all shadow-lg hover:shadow-sky-500/25 inline-flex items-center gap-2"
                         >
-                            {showAll 
-                                ? (language === "fr" ? "Voir moins" : "Show less") 
+                            {showAll
+                                ? (language === "fr" ? "Voir moins" : "Show less")
                                 : (language === "fr" ? "Voir plus d'images" : "View more images")}
-                            <svg 
-                                xmlns="http://www.w3.org/2000/svg" 
-                                width="18" height="18" 
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="18" height="18"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
                                 className={`transition-transform duration-300 ${showAll ? "rotate-180" : ""}`}
                             >
@@ -83,25 +94,25 @@ export default function Gallery() {
 
             {/* Modal Lightbox */}
             {selectedImage && (
-                <div 
+                <div
                     className="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 p-4 md:p-10 backdrop-blur-sm"
                     onClick={() => setSelectedImage(null)}
                 >
                     {/* Bouton Fermer */}
-                    <button 
+                    <button
                         className="absolute top-6 right-6 md:top-10 md:right-10 text-white hover:text-gray-300 bg-white/10 hover:bg-white/30 rounded-full p-2 transition-all shadow-lg border border-white/10"
                         onClick={() => setSelectedImage(null)}
                         aria-label="Fermer"
                     >
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
                     </button>
-                    
+
                     {/* Image Affichée */}
-                    <img 
-                        src={selectedImage} 
+                    <img
+                        src={selectedImage}
                         alt="Image agrandie"
                         className="max-w-full max-h-full object-contain rounded-md shadow-2xl scale-100 transition-transform duration-300"
-                        onClick={(e) => e.stopPropagation()} 
+                        onClick={(e) => e.stopPropagation()}
                     />
                 </div>
             )}

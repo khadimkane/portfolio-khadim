@@ -7,10 +7,10 @@ import { useLanguage } from "../context/LanguageContext";
 export default function Projects() {
     const { t } = useLanguage();
 
-    const projectIcons = [
-        <LayoutGrid key="0" size={48} className="text-sky-400 opacity-50" />,
-        <Smartphone key="1" size={48} className="text-emerald-400 opacity-50" />,
-        <Server key="2" size={48} className="text-purple-400 opacity-50" />
+    const projectImages = [
+        "/projects/iot_medical.png",
+        "/projects/alumni_network.png",
+        "/projects/university_network.png"
     ];
 
     return (
@@ -76,9 +76,16 @@ export default function Projects() {
                                 viewport={{ once: true }}
                                 className="bg-white/[0.02] border border-white/[0.08] rounded-3xl p-6 flex flex-col group hover:bg-white/[0.04] transition-colors shadow-lg"
                             >
-                                <div className="h-56 rounded-2xl bg-white/[0.03] border border-white/[0.05] mb-8 flex items-center justify-center relative shadow-sm overflow-hidden group-hover:bg-white/[0.05] transition-colors">
-                                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 blur-2xl opacity-10 bg-white w-32 h-32 rounded-full" />
-                                    {projectIcons[index % projectIcons.length]}
+                                <div className="h-56 rounded-2xl bg-white/[0.03] border border-white/[0.05] mb-8 flex items-center justify-center relative shadow-sm overflow-hidden group-hover:border-white/10 transition-colors p-[2px]">
+                                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 blur-3xl opacity-20 bg-sky-500/50 w-48 h-48 rounded-full transition-opacity duration-500 group-hover:opacity-40" />
+                                    <div className="w-full h-full rounded-2xl overflow-hidden relative z-10">
+                                        <div className="absolute inset-0 bg-gradient-to-t from-[#0c1015] via-black/20 to-transparent z-10 transition-opacity duration-500 group-hover:opacity-80" />
+                                        <img 
+                                            src={projectImages[index % projectImages.length]} 
+                                            alt={project.title} 
+                                            className="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-110"
+                                        />
+                                    </div>
                                 </div>
 
                                 <div className="flex-1">

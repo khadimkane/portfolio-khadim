@@ -10,79 +10,80 @@ export const fr = {
   hero: {
     iam: "Je suis",
     name: "Khadim Kane",
-    role1: "Ingénieur en Développement Web",
-    role2: "& Designer Graphique Senior",
+    role1: "Administrateur Réseaux & Systèmes",
+    role2: "Développeur Front-End",
+    role3: "Passionné en Cybersécurité",
     projectsBtn: "Mes projets",
     cvBtn: "Télécharger CV"
   },
   about: {
     title: "À propos de moi",
     stats: {
-      years: "10+",
-      yearsText: "Années d'expérience cumulées",
-      projects: "50+",
-      projectsText: "Projets web et design déployés"
+      years: "1+",
+      yearsText: "Années d'expérience",
+      projects: "5+",
+      projectsText: "Projets IT réalisés"
     },
-    p1_1: "Expert reconnu en ",
-    p1_2: "Développement Web",
-    p1_3: " et en ",
-    p1_4: "Design Graphique",
-    p1_5: ", je combine créativité visuelle et ingénierie logicielle pour concevoir des expériences digitales d'exception.",
-    p2: "Avec mon profil de créatif et développeur senior, j'apporte une vision globale sur chaque projet. Je maîtrise parfaitement les fondations technologiques modernes (React, Node.js, etc.) tout en appliquant les principes de design UX/UI les plus exigeants de l'industrie.",
-    p3: "Mon approche se distingue par l'excellence architecturale et la perfection du détail visuel. Chaque ligne de code et chaque pixel servent une expérience utilisateur optimale, conçue pour transformer l'interaction en émotion et marquer les esprits."
+    p1_1: "Passionné par les ",
+    p1_2: "technologies de l'information",
+    p1_3: " et du numérique, je suis spécialisé en ",
+    p1_4: "réseaux, systèmes et développement web",
+    p1_5: ". Rigoureux, curieux et orienté résultats, je possède une forte capacité d'adaptation.",
+    p2: "Actuellement Développeur Web chez ASTIC - AFRICAN SCHOOL FOR TIC, j'ai acquis des compétences en conception d'applications, gestion d'infrastructures réseaux et optimisation des systèmes informatiques grâce à ma formation.",
+    p3: "Animé par un excellent esprit d'équipe, je suis motivé à contribuer activement à des projets innovants tout en développant continuellement mes compétences techniques et professionnelles en cybersécurité."
   },
   formation: {
     title: "Parcours & Certifications",
     subtitle: "Un cursus académique et un cheminement rigoureux alliant l'ingénierie technique au raffinement esthétique.",
     items: [
       {
-        title: "Master en Ingénierie Logicielle & Développement Web",
-        school: "Institut Supérieur d'Informatique",
-        year: "2018 - 2020",
-        desc: "Spécialisation en architecture logicielle, développement web full-stack, scalabilité et optimisation des performances avancées."
+        title: "Licence en Systèmes Réseaux et Télécommunications",
+        school: "Université Alioune Diop de Bambey",
+        year: "Août 2024",
+        desc: "Formation en administration de réseaux, systèmes informatiques et télécommunications."
       },
       {
-        title: "Diplôme Supérieur en Design Graphique & UX/UI",
-        school: "École des Beaux-Arts et du Design",
-        year: "2015 - 2018",
-        desc: "Formation pointue sur la théorie des couleurs, la typographie, l'ergonomie des interfaces et la conception centrée sur l'utilisateur."
+        title: "Certificats Force-N : IA, Cybersécurité & Dev Front-End",
+        school: "Université Numérique Cheikh Hamidou Kane",
+        year: "2023 - 2025",
+        desc: "Certifications en Intelligence Artificielle pour Tous (2025), Développement Front-End (2024) et Analyste Junior en Cybersécurité (2023)."
       },
       {
-        title: "Certification Avancée Architectures Web Modernes",
-        school: "Professional Certificate",
-        year: "2021",
-        desc: "Maîtrise exhaustive des écosystèmes modernes pour la conception d'applications d'entreprise hautement interactives."
+        title: "Baccalauréat Scientifique",
+        school: "Lycée El Hadji Ibrahima Diop, Yeumbeul",
+        year: "Juillet 2020",
+        desc: "Parcours scientifique, bases de l'ingénierie."
       }
     ]
   },
   skills: {
     title: "Mes Compétences",
     subtitle: "Un mélange équilibré de compétences techniques et de design pour créer des solutions complètes.",
-    frontend: "Frontend & Mobile",
-    backend: "Backend & Data",
-    design: "Design UX/UI",
+    frontend: "Développement Web",
+    backend: "Bases de données",
+    design: "Systèmes & Réseaux",
     soft: "Soft Skills",
     items: {
-      soft1: "Travail d'équipe",
-      soft2: "Leadership",
-      soft3: "Communication",
-      soft4: "Pensée critique"
+      soft1: "Travail en équipe",
+      soft2: "Communication professionnelle",
+      soft3: "Résolution de problèmes",
+      soft4: "Capacité d'apprentissage"
     }
   },
   experience: {
     title: "Expériences Professionnelles",
     items: [
       {
-        role: "Lead Développeur Frontend",
-        company: "TechAgency Paris",
-        date: "2023 - Présent",
-        desc: "Direction de l'équipe front-end, refonte de l'architecture React, et mise en place d'un Design System complet.",
+        role: "Développeur Web",
+        company: "ASTIC Technologies",
+        date: "Mars 2026 - Aujourd'hui",
+        desc: "Développement web intégration de nouvelles fonctionnalités, d'interfaces utilisateur modernes et réactives, et collaboration avec l'équipe pour garantir une expérience utilisateur optimale.",
       },
       {
-        role: "Développeur Fullstack React/Node",
-        company: "Startup Studio Dakar",
-        date: "2021 - 2023",
-        desc: "Création de MVPs pour plusieurs startups, gestion de bases de données et conception d'APIs RESTful.",
+        role: "Stagiaire Technicien IT",
+        company: "",
+        date: "Septembre 2024 - Avril 2025",
+        desc: "Installation et maintenance d'équipements informatiques, configuration réseaux, assistance technique, et diagnostic matériel/logiciel.",
       }
     ]
   },
@@ -92,19 +93,19 @@ export const fr = {
     viewCase: "Voir le cas d'étude",
     items: [
       {
-        title: "SaaS E-commerce Premium",
-        desc: "Architecture et développement complet d'une solution de commerce unifiée pour les grandes marques. Gestion des stocks temps réel et analytique avancée.",
-        tags: ["Next.js", "Node.js", "PostgreSQL", "AWS"]
+        title: "Télésurveillance Médicale (IoT)",
+        desc: "Conception d'une application web et de capteurs IoT pour le suivi des patients à distance en temps réel.",
+        tags: ["IoT", "Web", "Capteurs", "Santé"]
       },
       {
-        title: "Application Mobile FinTech",
-        desc: "Design UI/UX et développement d'une application de gestion financière intuitive, intégrant le suivi des dépenses et projections intelligentes.",
-        tags: ["Flutter", "TypeScript", "Figma", "Firebase"]
+        title: "Plateforme Réseau Alumni UADB",
+        desc: "Plateforme destinée au suivi des anciens étudiants pour faciliter le réseautage et la gestion de communauté.",
+        tags: ["React.js", "Web", "Réseautage"]
       },
       {
-        title: "Infrastructure Cloud & Serveurs",
-        desc: "Déploiement réseau, refonte de l'infrastructure et mise en place de micro-services ultra-sécurisés pour le traitement de données massives.",
-        tags: ["Docker", "Linux", "Spring Boot", "Python"]
+        title: "Déploiement Réseaux Université",
+        desc: "Installation et configuration d'infrastructures réseaux (routeurs, switchs), sécurisation et maintenance.",
+        tags: ["Cisco IOS", "TCP/IP", "Sécurité"]
       }
     ]
   },
@@ -132,9 +133,9 @@ export const fr = {
     submitBtn: "Envoyer le message"
   },
   footer: {
-    desc: "Façonnant l'avenir du web, une ligne de code et un pixel à la fois. Expert en ingénierie front-end et en design d'interfaces haut de gamme.",
+    desc: "Façonnant l'avenir du web, une ligne de code et un pixel à la fois.Developpeur en front-end, technicien en systèmes, réseaux et en design d'interfaces haut de gamme.",
     navTitle: "Navigation Rapide",
     contactTitle: "Coordonnées",
-    copyright: "Khadim Kane. Conçu avec passion et précision."
+    copyright: "Khadim Kane Conçu avec passion et précision."
   }
 };
