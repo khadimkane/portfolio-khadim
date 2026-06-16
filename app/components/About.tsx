@@ -7,8 +7,8 @@ export default function About() {
     const { t } = useLanguage();
 
     return (
-        <section id="about" className="py-32 px-6 relative">
-            <div className="absolute top-1/2 left-0 w-[500px] h-[500px] bg-sky-500/5 blur-[120px] rounded-full -translate-y-1/2 -z-10 pointer-events-none" />
+        <section id="about" className="py-32 px-6 relative overflow-hidden">
+            <div className="absolute top-1/2 left-0 w-full max-w-[500px] h-[500px] bg-sky-500/5 blur-[120px] rounded-full -translate-y-1/2 -z-10 pointer-events-none" />
             
             <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
                 
@@ -26,12 +26,12 @@ export default function About() {
                         
                         <div className="relative z-10 space-y-8">
                             <div className="bg-white/[0.03] border border-white/[0.08] p-6 rounded-2xl backdrop-blur-sm">
-                                <h4 className="text-4xl font-bold font-serif text-white mb-2">{t.about.stats.years}</h4>
-                                <p className="text-gray-400">{t.about.stats.yearsText}</p>
+                                <h4 className="text-3xl sm:text-4xl font-bold font-serif text-white mb-2">{t.about.stats.years}</h4>
+                                <p className="text-gray-400 text-sm sm:text-base">{t.about.stats.yearsText}</p>
                             </div>
-                            <div className="bg-white/[0.03] border border-white/[0.08] p-6 rounded-2xl backdrop-blur-sm ml-8">
-                                <h4 className="text-4xl font-bold font-serif text-white mb-2">{t.about.stats.projects}</h4>
-                                <p className="text-gray-400">{t.about.stats.projectsText}</p>
+                            <div className="bg-white/[0.03] border border-white/[0.08] p-6 rounded-2xl backdrop-blur-sm sm:ml-8 mt-4 sm:mt-0">
+                                <h4 className="text-3xl sm:text-4xl font-bold font-serif text-white mb-2">{t.about.stats.projects}</h4>
+                                <p className="text-gray-400 text-sm sm:text-base">{t.about.stats.projectsText}</p>
                             </div>
                         </div>
                     </div>

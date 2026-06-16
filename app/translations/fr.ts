@@ -106,6 +106,11 @@ export const fr = {
         title: "Déploiement Réseaux Université",
         desc: "Installation et configuration d'infrastructures réseaux (routeurs, switchs), sécurisation et maintenance.",
         tags: ["Cisco IOS", "TCP/IP", "Sécurité"]
+      },
+      {
+        title: "Plateforme E-learning AppTeere",
+        desc: "Conception et développement d'une plateforme web intuitive dédiée à la lecture et aux cours en ligne.",
+        tags: ["laravel-filament", "mysql", "Next.js"]
       }
     ]
   },

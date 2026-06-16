@@ -15,7 +15,7 @@ export default function Hero() {
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 1 }}
                 >
-                    <h1 className="text-6xl font-bold leading-tight text-white font-serif">
+                    <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-white font-serif">
                         {t.hero.iam}
                         <span className="gradient-text tracking-wide block"> {t.hero.name}</span>
                     </h1>
@@ -32,7 +32,7 @@ export default function Hero() {
                             ))}
                     </p>
 
-                    <div className="mt-8 flex gap-4">
+                    <div className="mt-8 flex flex-col sm:flex-row gap-4">
                         <a
                             href="#projects"
                             className="px-8 py-4 rounded-full bg-sky-500 hover:bg-sky-600 transition-colors text-white font-medium shadow-lg hover:shadow-sky-500/25"
@@ -57,10 +57,10 @@ export default function Hero() {
                     className="flex justify-center relative"
                 >
                     {/* Glow */}
-                    <div className="absolute w-[520px] h-[520px] rounded-full bg-sky-500 blur-3xl opacity-20"></div>
+                    <div className="absolute w-[320px] h-[320px] sm:w-[420px] sm:h-[420px] lg:w-[520px] lg:h-[520px] rounded-full bg-sky-500 blur-3xl opacity-20 transition-all duration-300"></div>
 
                     {/* Container image */}
-                    <div className="relative w-[500px] h-[500px] rounded-full border-4 border-white/10 shadow-2xl overflow-hidden bg-[#0c1015] flex items-center justify-center">
+                    <div className="relative w-[280px] h-[280px] sm:w-[380px] sm:h-[380px] lg:w-[500px] lg:h-[500px] rounded-full border-4 border-white/10 shadow-2xl overflow-hidden bg-[#0c1015] flex items-center justify-center transition-all duration-300">
                         <img
                             src="/profile.jpg"
                             alt="profile"

@@ -1,10 +1,14 @@
 "use client";
 
+import { useState } from "react";
+import { Menu, X } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
 import ThemeToggle from "./ThemeToggle";
 import { useLanguage } from "../context/LanguageContext";
 
 export default function Navbar() {
     const { t, language, setLanguage } = useLanguage();
+    const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
     return (
         <nav className="fixed top-0 w-full z-50 bg-[#0c1015]/80 backdrop-blur-md border-b border-white/5">
@@ -14,6 +18,15 @@ export default function Navbar() {
                     <h1 className="text-2xl font-bold text-white tracking-wide font-serif">
                         Khadim Kane
                     </h1>
+
+                    {/* Hamburger Button (Mobile Only) */}
+                    <button
+                        className="md:hidden text-white p-2 focus:outline-none"
+                        onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+                        aria-label="Toggle mobile menu"
+                    >
+                        {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+                    </button>
                 </div>
 
                 {/* Navigation Center */}
@@ -86,6 +99,55 @@ export default function Navbar() {
                     </a>
                 </div>
             </div>
+
+            {/* Mobile Menu Dropdown */}
+            <AnimatePresence>
+                {isMobileMenuOpen && (
+                    <motion.div
+                        initial={{ opacity: 0, height: 0 }}
+                        animate={{ opacity: 1, height: "auto" }}
+                        exit={{ opacity: 0, height: 0 }}
+                        className="md:hidden border-t border-white/10 bg-[#0c1015]/95 backdrop-blur-xl overflow-hidden"
+                    >
+                        <ul className="flex flex-col px-6 py-6 space-y-4">
+                            <li>
+                                <a href="#about" onClick={() => setIsMobileMenuOpen(false)} className="block text-lg font-medium text-gray-300 hover:text-white transition-colors">
+                                    {t.nav.about}
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#formation" onClick={() => setIsMobileMenuOpen(false)} className="block text-lg font-medium text-gray-300 hover:text-white transition-colors">
+                                    {t.nav.formation}
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#skills" onClick={() => setIsMobileMenuOpen(false)} className="block text-lg font-medium text-gray-300 hover:text-white transition-colors">
+                                    {t.nav.skills}
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#projects" onClick={() => setIsMobileMenuOpen(false)} className="block text-lg font-medium text-gray-300 hover:text-white transition-colors">
+                                    {t.nav.projects}
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#gallery" onClick={() => setIsMobileMenuOpen(false)} className="block text-lg font-medium text-gray-300 hover:text-white transition-colors">
+                                    {t.gallery?.navTitle || "Gallery"}
+                                </a>
+                            </li>
+                            <li className="pt-4 border-t border-white/10 mt-2">
+                                <a
+                                    href="#contact"
+                                    onClick={() => setIsMobileMenuOpen(false)}
+                                    className="flex w-full justify-center px-5 py-3 rounded-xl bg-sky-500 hover:bg-sky-600 text-white font-semibold transition-all shadow-lg"
+                                >
+                                    {t.nav.contactBtn}
+                                </a>
+                            </li>
+                        </ul>
+                    </motion.div>
+                )}
+            </AnimatePresence>
         </nav>
     );
 }

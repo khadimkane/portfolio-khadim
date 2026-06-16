@@ -10,7 +10,8 @@ export default function Projects() {
     const projectImages = [
         "/projects/iot_medical.png",
         "/projects/alumni_network.png",
-        "/projects/university_network.png"
+        "/projects/university_network.png",
+        "/projects/appteere.png.jpeg"
     ];
 
     return (
@@ -66,7 +67,7 @@ export default function Projects() {
                         </p>
                     </div>
 
-                    <div className="grid lg:grid-cols-3 gap-8">
+                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                         {t.projects.items.map((project, index) => (
                             <motion.div
                                 key={index}

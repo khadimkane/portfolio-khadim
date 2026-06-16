@@ -100,6 +100,11 @@ export const en = {
         title: "University Network Infrastructure",
         desc: "Installation and configuration of network infrastructures (routers, switches), security enforcement, and maintenance.",
         tags: ["Cisco IOS", "TCP/IP", "Security"]
+      },
+      {
+        title: "AppTeere E-learning Platform",
+        desc: "Design and development of an intuitive web platform dedicated to reading and online courses.",
+        tags: ["E-learning", "Web", "Platform", "Knowledge"]
       }
     ]
   },
